@@ -1,0 +1,6 @@
+New Feature: Study Planner
+
+1. Daily Study Schedule
+2. Subject-wise Task Management
+3. Assignment Reminders
+4. Academic Progress Tracking
