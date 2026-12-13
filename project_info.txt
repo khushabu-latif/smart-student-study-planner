@@ -7,3 +7,18 @@ This project helps students manage their study schedules,
 track academic performance and organize their learning activities.
 
 Developer: Khushabu Latif
+
+
+
+
+
+
+
+
+
+Main Features:
+1. Student Registration and Login
+2. Study Schedule Management
+3. Task and Assignment Tracking
+4. Academic Performance Monitoring
+5. Progress Reports
