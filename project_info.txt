@@ -22,3 +22,7 @@ Main Features:
 3. Task and Assignment Tracking
 4. Academic Performance Monitoring
 5. Progress Reports
+
+
+
+Project Status: Git and GitHub practical completed.
